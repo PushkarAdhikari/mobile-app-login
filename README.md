@@ -38,3 +38,9 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/PushkarAdhikari/mobile-app-login.git
+```
+
+## Screenshot
+
+<img width="411" height="882" alt="Screenshot 2026-05-09 161834" src="https://github.com/user-attachments/assets/c1943090-e524-438c-a975-a12262c4c40e" />
+
